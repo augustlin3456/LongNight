@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>長夜燈行</title>
+<meta name="description" content="帶一盞燈，走進最長的夜。動作 roguelite 遊戲，Android 下載安裝，iPhone 與電腦用瀏覽器直接玩。">
+<meta property="og:title" content="長夜燈行">
+<meta property="og:description" content="帶一盞燈，走進最長的夜。">
+<meta property="og:image" content="https://augustlin3456.github.io/LongNight/img/camp.jpg">
+<meta name="theme-color" content="#070917">
+<link rel="icon" href="img/icon.png">
+<link rel="apple-touch-icon" href="img/icon.png">
+<style>
+:root{color-scheme:dark;--night:#070917;--panel:#101430;--line:#2b3157;--paper:#efe9db;--mute:#a4a8c2;--flame:#ffc46b;--ember:#9a5a1e}
+*{box-sizing:border-box}
+body{margin:0;background:var(--night);color:var(--paper);font:17px/1.75 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
+h1,h2{font-family:"Noto Serif TC","Songti TC","PMingLiU",serif;font-weight:700;line-height:1.25;text-wrap:balance;margin:0}
+a{color:var(--flame)}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--flame);outline-offset:3px;border-radius:6px}
+.hero{position:relative;min-height:min(92svh,760px);display:flex;align-items:flex-end;padding:28px 20px 40px;background:linear-gradient(180deg,rgba(7,9,23,.1) 0%,rgba(7,9,23,.35) 45%,var(--night) 97%),url(img/camp.jpg) 50% 30%/cover}
+.hero>div,main{width:100%;max-width:920px;margin:0 auto}main{max-width:960px}
+h1{font-size:clamp(46px,13vw,92px);color:#ffdc9c;text-shadow:0 2px 22px rgba(0,0,0,.7)}
+.sub{margin:6px 0 22px;font-size:19px;text-shadow:0 1px 8px #000}
+.go{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;flex-direction:column;justify-content:center;min-height:60px;padding:9px 26px;border-radius:9px;border:1px solid var(--flame);text-decoration:none;color:var(--paper);background:rgba(16,20,48,.88);font-size:19px;font-weight:700;line-height:1.35}
+.btn small{font-weight:400;font-size:13.5px;color:#d9d5c8}
+.btn.first{background:var(--ember);order:-1}
+.btn:hover{filter:brightness(1.15)}
+.ver{margin:14px 0 0;font-size:14.5px;color:var(--mute);min-height:1.75em}
+main{padding:20px 20px 60px}
+section{margin-top:44px}
+h2{font-size:28px;color:var(--flame);margin-bottom:10px}
+ol,ul{margin:0;padding-left:1.35em}li{margin:7px 0}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:14px}
+figure{margin:0}figure img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px;border:1px solid var(--line);display:block}
+figcaption{font-size:15px;color:var(--mute);margin-top:6px}
+details{border:1px solid var(--line);background:var(--panel);border-radius:8px;padding:12px 16px;margin-top:10px}
+summary{cursor:pointer;font-weight:700}details p{margin:8px 0 2px;color:#d6d3cb}
+footer{margin-top:52px;padding-top:18px;border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
+</style>
+</head>
+<body>
+<header class="hero"><div>
+<h1>長夜燈行</h1>
+<p class="sub">帶一盞燈，走進最長的夜。</p>
+<div class="go">
+<a class="btn" id="apk" href="LongNight.apk" download>下載 Android 版<small id="size">安裝後可離線玩</small></a>
+<a class="btn" id="play" href="play/">直接在瀏覽器玩<small>iPhone、電腦都可以，第一次約載入 45 MB</small></a>
+</div>
+<p class="ver" id="ver"></p>
+</div></header>
+<main>
+<section id="android"><h2>Android 安裝</h2>
+<ol>
+<li>按「下載 Android 版」，等下載完成。</li>
+<li>點開下載的檔案。第一次安裝時，手機會要你允許瀏覽器「安裝未知的應用程式」。</li>
+<li>按「安裝」；已經裝過舊版的按「更新」，進度會保留，<strong>不要先移除舊版</strong>。</li>
+</ol>
+<details><summary>手機跳出安全提醒</summary><p>這個遊戲沒有上架 Play 商店，所以 Android 會提醒你來源。確認是從這個網頁下載的，再選「仍要安裝」。遊戲只使用網路（檢查更新、帳號同步）和震動。需要 Android 7 以上、64 位元的手機。</p></details>
+</section>
+<section id="ios"><h2>iPhone 玩法</h2>
+<ol><li>用 Safari 開這個網頁，按「直接在瀏覽器玩」，把手機橫放。</li><li>想要全螢幕：按「分享」，選「加入主畫面」，再從主畫面打開。</li></ol>
+<details><summary>進度存在哪裡</summary><p>存在你的瀏覽器裡。清除 Safari 的網站資料，進度也會一起清掉。</p></details>
+</section>
+<section><h2>在黑暗裡，光就是你的武器</h2>
+<p>敵人站在黑暗裡只受一半傷害。點亮燈柱、把牠們引進光裡，再一口氣反擊。走過三片土地，找回沒花完的金幣，邀請新的夥伴上路。</p>
+<div class="shots">
+<figure><img src="img/fight.jpg" alt="刀客赤焰在燈柱旁揮出一圈火焰" loading="lazy"><figcaption>16 位角色，各有自己的普攻、技能和大招</figcaption></figure>
+<figure><img src="img/frost.jpg" alt="霜夜區域的戰鬥畫面，提燈人被雪怪包圍" loading="lazy"><figcaption>三片土地，每趟的房間和祝福都不同</figcaption></figure>
+<figure><img src="img/pets.jpg" alt="祈願結果，抽到十隻不同稀有度的寵物" loading="lazy"><figcaption>14 種寵物會跟著你一起攻擊</figcaption></figure>
+<figure><img src="img/skins.jpg" alt="換角畫面，舞者沙羅穿著鳳凰造型" loading="lazy"><figcaption>32 款造型、16 種裝備，都有特質可以升級</figcaption></figure>
+</div>
+</section>
+<footer>沒有廣告，沒有真錢付費（商城的儲值是模擬的）。使用 Godot Engine 製作；模型 Quaternius、音效 Kenney（CC0）、字型 Noto（OFL）。<a href="licenses.txt">授權全文</a></footer>
+</main>
+<script>
+var ios=/iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1),droid=/Android/.test(navigator.userAgent);
+document.getElementById(droid?'apk':'play').classList.add('first');
+if(ios)document.getElementById('android').before(document.getElementById('ios'));
+fetch('version.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(v){document.getElementById('ver').textContent='目前版本 '+v.version+(v.note?'：'+v.note:'');document.getElementById('size').textContent=Math.round(v.size/1e6)+' MB，安裝後可離線玩'}).catch(function(){});
+</script>
+</body>
+</html>
